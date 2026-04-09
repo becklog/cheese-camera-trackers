@@ -13,6 +13,7 @@ This repository contains STL files for 3D printable trackers, specifically desig
 The ready-to-print `.stl` files are provided in this repository. If you would like the original Fusion design files to make modifications, please send me an email.
 
 ## Roadmap
+* [x] Print Variations and test within VFX Lab
 * [ ] Variations for active IR LEDs
 
 ## License
